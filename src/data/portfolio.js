@@ -1,5 +1,6 @@
 import {
   FaBrain,
+  FaComments,
   FaCode,
   FaDatabase,
   FaEnvelope,
@@ -10,9 +11,9 @@ import {
   FaLocationDot,
   FaPhone,
   FaServer,
-  FaTools,
+  FaScrewdriverWrench,
 } from 'react-icons/fa6';
-import { SiMongodb, SiSpringboot, SiWebsocket } from 'react-icons/si';
+import { SiMongodb, SiSpringboot } from 'react-icons/si';
 
 export const owner = {
   name: 'Hariharan P',
@@ -38,7 +39,7 @@ export const skillGroups = [
   { title: 'Backend', icon: FaServer, skills: [['Spring Boot', 88], ['REST API', 86], ['WebSocket', 80], ['Spring Security', 76]] },
   { title: 'Database', icon: FaDatabase, skills: [['MongoDB', 84], ['MySQL', 75]] },
   { title: 'Frontend', icon: FaBrain, skills: [['React', 72], ['HTML', 85], ['CSS', 80], ['JavaScript', 76]] },
-  { title: 'Tools', icon: FaTools, skills: [['Git', 82], ['GitHub', 82], ['VS Code', 88], ['Postman', 84], ['Maven', 78]] },
+  { title: 'Tools', icon: FaScrewdriverWrench, skills: [['Git', 82], ['GitHub', 82], ['VS Code', 88], ['Postman', 84], ['Maven', 78]] },
   { title: 'Concepts', icon: FaGraduationCap, skills: [['OOP', 88], ['Data Structures', 80], ['Algorithms', 76], ['Microservices', 70], ['Kafka', 65], ['JWT Authentication', 78]] },
 ];
 
@@ -57,7 +58,7 @@ export const projects = [
       'Developed a real-time chat application using Spring Boot, MongoDB, and WebSocket that supports instant messaging between users with persistent chat history.',
     technologies: ['Java', 'Spring Boot', 'MongoDB', 'WebSocket'],
     features: ['Real-time Messaging', 'Group Chat', 'Online Status', 'Message History', 'Notifications'],
-    icon: SiWebsocket,
+    icon: FaComments,
   },
   {
     name: 'AI-Based Project',
@@ -106,4 +107,4 @@ export const contactLinks = [
   { label: 'Location', value: owner.location, href: 'https://maps.google.com/?q=India', icon: FaLocationDot },
 ];
 
-export const techIcons = [FaJava, SiSpringboot, SiMongodb, SiWebsocket, FaBrain];
+export const techIcons = [FaJava, SiSpringboot, SiMongodb, FaComments, FaBrain];
